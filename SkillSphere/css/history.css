@@ -1,0 +1,167 @@
+/* ========================================
+   LEARNING HISTORY
+======================================== */
+
+body{
+ font-family:'Poppins',sans-serif;
+}
+
+.history-page {
+
+    min-height: 100vh;
+
+    padding: 50px 20px;
+
+    background: #f4f7fb;
+
+}
+
+.history-container {
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+.history-header {
+
+    margin-bottom: 30px;
+
+}
+
+.history-header a {
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+}
+
+.history-header h1 {
+
+    margin-top: 20px;
+
+    font-size: 2.2rem;
+
+}
+
+.history-header p {
+
+    color: #6b7280;
+
+    margin-top: 8px;
+
+}
+
+
+.history-card {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.06);
+
+}
+
+.history-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+.history-title span {
+
+    color: #2563eb;
+
+    font-weight: 600;
+
+}
+
+
+.history-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #eee;
+
+}
+
+.history-item:last-child {
+
+    border-bottom: none;
+
+}
+
+
+.history-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #eff6ff;
+
+    font-size: 20px;
+
+}
+
+
+.history-content {
+
+    flex: 1;
+
+}
+
+.history-content strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+}
+
+.history-content span {
+
+    font-size: 13px;
+
+    color: #888;
+
+}
+
+
+.no-history {
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    color: #999;
+
+}

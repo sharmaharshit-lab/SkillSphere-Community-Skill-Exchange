@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | SkillSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="profile-page">
+
+        <div class="profile-container">
+
+            <!-- Header -->
+
+            <div class="profile-header">
+
+                <a href="dashboard.html">
+                    ← Back to Dashboard
+                </a>
+
+                <h1>My Profile</h1>
+
+                <p>
+                    Manage your personal and academic information.
+                </p>
+
+            </div>
+
+
+            <!-- Profile Card -->
+
+            <section class="profile-card">
+
+                <div class="profile-top">
+
+                    <div class="profile-avatar"
+                         id="profileAvatar">
+                        U
+                    </div>
+
+                    <div>
+
+                        <h2 id="profileName">
+                            User
+                        </h2>
+
+                        <p id="profileEmail">
+                            user@example.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Profile Form -->
+
+                <form id="profileForm">
+
+                    <div class="profile-grid">
+
+                        <div class="profile-field">
+
+                            <label for="profileFullName">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="profileFullName"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label for="profileEmailInput">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="profileEmailInput"
+                                disabled
+                            >
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label for="college">
+                                College / Institution
+                            </label>
+
+                            <input
+                                type="text"
+                                id="college"
+                                placeholder="Your college"
+                            >
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label for="course">
+                                Course
+                            </label>
+
+                            <input
+                                type="text"
+                                id="course"
+                                placeholder="B.Tech Computer Science"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-field">
+
+                        <label for="bio">
+                            About Me
+                        </label>
+
+                        <textarea
+                            id="bio"
+                            rows="4"
+                            placeholder="Tell the community about yourself..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="profile-field">
+
+                        <label for="interests">
+                            Interests
+                        </label>
+
+                        <input
+                            type="text"
+                            id="interests"
+                            placeholder="AI, Web Development, Design"
+                        >
+
+                        <small>
+                            Separate interests using commas.
+                        </small>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="profile-save-btn">
+
+                        Save Profile
+
+                    </button>
+
+                    <p
+                        id="profileMessage"
+                        class="profile-message">
+                    </p>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/profile.js"></script>
+
+</body>
+
+</html>

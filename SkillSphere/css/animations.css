@@ -1,0 +1,615 @@
+/* ========================================
+
+Animations
+
+======================================== */
+
+.fade-up{
+
+    animation:fadeUp .8s ease both;
+
+}
+
+.float{
+
+    animation:float 5s ease-in-out infinite;
+
+}
+
+.pulse{
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.hero-progress-fill{
+
+    width:0;
+
+    height:100%;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    animation:fillProgress 2s ease forwards;
+
+}
+
+/*=========================================
+Hero Animations
+=========================================*/
+
+/* Floating Dashboard */
+
+@keyframes floatDashboard{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* Progress Bar */
+
+@keyframes fillProgress{
+
+    from{
+
+        width:0%;
+
+    }
+
+    to{
+
+        width:78%;
+
+    }
+
+}
+
+/* Counter Pop */
+
+@keyframes counterPop{
+
+    0%{
+
+        transform:scale(.8);
+
+        opacity:0;
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* Fade Up */
+
+@keyframes revealUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero-dashboard{
+
+    animation:floatDashboard 5s ease-in-out infinite;
+
+}
+
+
+
+.hero-stats div{
+
+    animation:counterPop .8s ease forwards;
+
+}
+
+.hero-content{
+
+    animation:revealUp .8s ease;
+
+}
+
+.hero-dashboard{
+
+    animation:
+        revealUp .8s ease,
+        floatDashboard 5s ease-in-out infinite;
+
+}
+
+.feature-card{
+
+    transition:
+        transform .35s,
+        box-shadow .35s;
+
+}
+
+.feature-card:hover .feature-icon{
+
+    transform:rotate(10deg) scale(1.08);
+
+}
+
+.feature-icon{
+
+    transition:.35s;
+
+}
+
+/*=========================================
+Timeline Animations
+=========================================*/
+
+.step-card{
+
+    transition:
+    transform .35s,
+    box-shadow .35s;
+
+}
+
+.step-card:hover .step-icon{
+
+    transform:rotate(12deg) scale(1.08);
+
+}
+
+.step-icon{
+
+    transition:.4s ease;
+
+}
+
+.timeline-line{
+
+    animation:growLine 2s ease forwards;
+
+    transform-origin:left;
+
+}
+
+@keyframes growLine{
+
+    from{
+
+        transform:scaleX(0);
+
+    }
+
+    to{
+
+        transform:scaleX(1);
+
+    }
+
+}
+
+/*=========================================
+Skill Cards Animation
+=========================================*/
+
+.skill-box{
+
+    transition:
+        transform .35s,
+        box-shadow .35s;
+
+}
+
+.skill-box:hover .skill-icon{
+
+    transform:scale(1.12) rotate(10deg);
+
+}
+
+.skill-icon{
+
+    transition:.35s ease;
+
+}
+
+.skill-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.55),
+        transparent
+    );
+
+    transition:.8s;
+
+}
+
+.skill-box:hover::before{
+
+    left:100%;
+
+}
+
+
+/*=========================================
+Community Animations
+=========================================*/
+
+.story-card{
+
+    transition:.35s;
+
+}
+
+.story-avatar{
+
+    transition:.35s;
+
+}
+
+.story-card:hover .story-avatar{
+
+    transform:scale(1.08) rotate(-8deg);
+
+}
+
+.stat-card{
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ========================================
+   ABOUT ANIMATIONS
+======================================== */
+
+.about-content {
+    animation: revealUp .8s ease;
+}
+
+
+.about-card {
+    animation: fadeUp .8s ease both;
+}
+
+
+.about-card:nth-child(2) {
+    animation-delay: .15s;
+}
+
+
+.about-card:nth-child(3) {
+    animation-delay: .3s;
+}
+
+/*=========================================
+CTA Animations
+=========================================*/
+
+@keyframes floatCircle{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.cta-circle{
+
+    animation:floatCircle 8s ease-in-out infinite;
+
+}
+
+.avatars span{
+
+    transition:.35s;
+
+}
+
+.avatars span:hover{
+
+    transform:translateY(-8px) scale(1.08);
+
+}
+
+.cta-buttons .btn{
+
+    transition:.35s;
+
+}
+
+.cta-buttons .btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/*=========================================
+Footer Animation
+=========================================*/
+
+.footer-links a{
+
+    transition:.3s ease;
+
+}
+
+.footer-links a:hover{
+
+    padding-left:6px;
+
+}
+
+.social-links a{
+
+    transition:.35s ease;
+
+}
+
+.footer-brand .logo{
+
+    transition:.35s;
+
+}
+
+.footer-brand .logo:hover{
+
+    transform:scale(1.04);
+
+}
+
+/*=========================================
+Authentication Animation
+=========================================*/
+
+.auth-card{
+
+animation:revealUp .8s ease;
+
+}
+
+.community-card{
+
+animation:floatDashboard 5s ease-in-out infinite;
+
+}
+
+.input-group input{
+
+transition:.3s;
+
+}
+
+.input-group input:hover{
+
+transform:translateY(-2px);
+
+}
+
+.auth-btn{
+
+transition:.35s;
+
+}
+
+.auth-btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+/*=========================================
+Register Page Animation
+=========================================*/
+
+.auth-card h1{
+
+animation:fadeIn .8s ease;
+
+}
+
+.community-stat{
+
+transition:.35s;
+
+}
+
+.community-stat:hover{
+
+transform:translateX(8px);
+
+}
+
+/* Dashboard Cards */
+
+.goal-item{
+
+animation:fadeUp .8s ease forwards;
+
+}
+
+.mini-card{
+
+animation:fadeUp .8s ease forwards;
+
+}
+
+/*========================================
+Milestone 4 Animations
+========================================*/
+
+.partner-card {
+
+    animation: fadeUp .6s ease both;
+
+}
+
+
+.quick-action {
+
+    animation: fadeUp .6s ease both;
+
+}
+
+
+.activity-item {
+
+    animation: fadeUp .6s ease both;
+
+}
+
+
+.community-highlight {
+
+    animation: fadeUp .8s ease both;
+
+}
+
+
+.partner-avatar {
+
+    transition: .3s ease;
+
+}
+
+
+.partner-card:hover .partner-avatar {
+
+    transform: scale(1.08) rotate(-5deg);
+
+}

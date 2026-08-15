@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Learning Goals | SkillSphere</title>
+
+    <link rel="stylesheet" href="css/goals.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="goals-page">
+
+        <div class="goals-container">
+
+            <!-- Header -->
+
+            <div class="goals-header">
+
+                <a href="dashboard.html">
+                    ← Back to Dashboard
+                </a>
+
+                <h1>Learning Goals</h1>
+
+                <p>
+                    Set goals and track your learning progress.
+                </p>
+
+            </div>
+
+
+            <!-- Create Goal -->
+
+            <section class="goal-create-card">
+
+                <h2>Create Learning Goal</h2>
+
+                <p>
+                    What do you want to achieve?
+                </p>
+
+                <form id="goalForm">
+
+                    <div class="goal-input">
+
+                        <label for="goalTitle">
+                            Goal
+                        </label>
+
+                        <input
+                            type="text"
+                            id="goalTitle"
+                            placeholder="Example: Learn React"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="goal-input">
+
+                        <label for="goalDate">
+                            Target Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="goalDate"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="goal-btn">
+
+                        + Add Goal
+
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Goals List -->
+
+            <section class="goals-list-card">
+
+                <div class="goals-title">
+
+                    <div>
+
+                        <h2>My Learning Goals</h2>
+
+                        <p>
+                            Track your progress.
+                        </p>
+
+                    </div>
+
+                    <span id="goalCount">
+                        0 Goals
+                    </span>
+
+                </div>
+
+
+                <div id="goalsList">
+
+                    <!-- Goals appear here -->
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/utils.js"></script>
+    <!-- <script src="js/storage.js"></script> -->
+    <script src="js/auth.js"></script>
+    <script src="js/goals.js"></script>
+
+</body>
+
+</html>

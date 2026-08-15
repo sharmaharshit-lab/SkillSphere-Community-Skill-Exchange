@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Discover | SkillSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/discover.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="discover-page">
+
+        <div class="discover-container">
+
+            <!-- Header -->
+
+            <div class="discover-header">
+
+                <a href="dashboard.html">
+                    ← Back to Dashboard
+                </a>
+
+                <h1>Discover Learning Partners</h1>
+
+                <p>
+                    Find people who can teach skills you want to learn.
+                </p>
+
+            </div>
+
+
+            <!-- Search -->
+
+            <div class="discover-search">
+
+                <input
+                    type="text"
+                    id="skillSearch"
+                    placeholder="Search by skill..."
+                >
+
+            </div>
+
+
+            <!-- Results -->
+
+            <section class="discover-card">
+
+                <div class="discover-card-header">
+
+                    <h2>Recommended Partners</h2>
+
+                    <span id="partnerCount">
+                        0 Partners
+                    </span>
+
+                </div>
+
+
+                <div id="discoverList">
+
+                    <!-- Partners will appear here -->
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/utils.js"></script>
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/matching.js"></script>
+
+    <script src="js/discover.js"></script>
+
+</body>
+
+</html>

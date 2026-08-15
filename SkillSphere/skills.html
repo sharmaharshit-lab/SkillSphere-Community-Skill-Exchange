@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Skills | SkillSphere</title>
+
+    <link rel="stylesheet" href="css/skills.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <main class="skills-page">
+
+        <div class="skills-container">
+
+            <!-- Header -->
+
+            <div class="skills-header">
+
+                <a href="dashboard.html">
+                    ← Back to Dashboard
+                </a>
+
+                <h1>My Skills</h1>
+
+                <p>
+                    Manage the skills you teach and want to learn.
+                </p>
+
+            </div>
+
+
+            <!-- Skills I Can Teach -->
+
+            <section class="skills-card">
+
+                <div class="skills-card-header">
+
+                    <div>
+
+                        <h2>Skills I Can Teach</h2>
+
+                        <p>
+                            Share your expertise with the community.
+                        </p>
+
+                    </div>
+
+                    <button
+                        class="skill-add-btn"
+                        id="addTeachSkillBtn">
+
+                        + Add Skill
+
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="teachSkillsList"
+                    class="skills-list">
+
+                </div>
+
+            </section>
+
+
+            <!-- Skills I Want To Learn -->
+
+            <section class="skills-card">
+
+                <div class="skills-card-header">
+
+                    <div>
+
+                        <h2>Skills I Want to Learn</h2>
+
+                        <p>
+                            Add skills you want to develop.
+                        </p>
+
+                    </div>
+
+                    <button
+                        class="skill-add-btn"
+                        id="addLearnSkillBtn">
+
+                        + Add Skill
+
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="learnSkillsList"
+                    class="skills-list">
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/utils.js"></script>
+    <!-- <script src="js/storage.js"></script> -->
+    <script src="js/auth.js"></script>
+    <script src="js/skills.js"></script>
+
+</body>
+
+</html>

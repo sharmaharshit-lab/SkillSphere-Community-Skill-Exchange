@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dashboard | SkillSphere</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="dashboard">
+      <!-- Mobile Dashboard Header -->
+
+      <div class="mobile-dashboard-header">
+        <a href="dashboard.html" class="mobile-dashboard-logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+
+          <strong>SkillSphere</strong>
+        </a>
+
+        <button
+          class="sidebar-toggle"
+          id="sidebarToggle"
+          aria-label="Open dashboard menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Sidebar -->
+
+      <aside class="sidebar">
+        <div class="sidebar-logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+
+          <div>
+            <h2>SkillSphere</h2>
+
+            <span>Learn • Teach • Grow</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-menu">
+          <a href="dashboard.html" class="active">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+          </a>
+
+          <a href="profile.html">
+            <i class="fa-solid fa-user"></i>
+            Profile
+          </a>
+
+          <a href="skills.html">
+            <i class="fa-solid fa-book-open"></i>
+            Skills
+          </a>
+
+          <a href="discover.html">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Discover
+          </a>
+
+          <a href="goals.html">
+            <i class="fa-solid fa-bullseye"></i>
+            Goals
+          </a>
+
+          <!-- <a href="analytics.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Analytics
+            </a> -->
+
+          <a href="history.html">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            History
+          </a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+          <i class="fa-solid fa-right-from-bracket"></i>
+
+          Logout
+        </button>
+      </aside>
+
+      <!-- Main -->
+
+      <main class="main-content">
+        <!-- Header -->
+
+        <header class="topbar">
+          <div>
+            <h1 id="greeting"></h1>
+
+            <p id="todayDate"></p>
+          </div>
+
+          <div class="topbar-right">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+
+              <input type="text" placeholder="Search skills..." />
+            </div>
+
+            <button class="icon-btn">
+              <i class="fa-regular fa-bell"></i>
+            </button>
+
+            <a href="profile.html" class="user-profile">
+              <div class="avatar">U</div>
+
+              <div>
+                <strong id="userName"> User </strong>
+              </div>
+            </a>
+          </div>
+        </header>
+
+        <!-- Dashboard Content -->
+
+        <section class="dashboard-home">
+          <!-- Statistics -->
+
+          <div class="stats-grid">
+            <div class="stat-card blue">
+              <div class="stat-icon">
+                <i class="fa-solid fa-book-open"></i>
+              </div>
+
+              <div>
+                <h3 id="skillsTeachCount">0</h3>
+
+                <p>Skills Offered</p>
+              </div>
+            </div>
+
+            <div class="stat-card green">
+              <div class="stat-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+
+              <div>
+                <h3 id="skillsLearnCount">0</h3>
+
+                <p>Learning</p>
+              </div>
+            </div>
+
+            <div class="stat-card orange">
+              <div class="stat-icon">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+
+              <div>
+                <h3 id="goalCount">0</h3>
+
+                <p>Goals</p>
+              </div>
+            </div>
+
+            <!-- <div class="stat-card red">
+              <div class="stat-icon">
+                <i class="fa-solid fa-fire"></i>
+              </div>
+
+              <div>
+                <h3 id="streakCount">0</h3>
+
+                <p>Day Streak</p>
+              </div>
+            </div> -->
+          </div>
+        </section>
+
+        <!-- Learning Progress Section -->
+
+        <section class="progress-section">
+          <!-- Learning Goals -->
+
+          <div class="goals-widget">
+            <h2>Learning Progress</h2>
+
+            <div id="goalProgressList"></div>
+          </div>
+
+          <!-- Right Side -->
+
+          <!-- <div class="dashboard-side">
+             Streak -->
+
+          <!-- <div class="mini-card">
+              <h3>🔥 Learning Streak</h3>
+
+              <p id="learningStreak">12 Days</p>
+            </div> -->
+
+          <!-- Deadline -->
+
+          <!-- <div class="mini-card">
+              <h3>📅 Next Deadline</h3>
+
+              <p>React Project</p>
+
+              <span>Due in 5 Days</span>
+            </div> -->
+          <!-- </div> -->
+        </section>
+
+        <!-- ======================================
+     COMMUNITY SECTION
+====================================== -->
+
+        <section class="community-dashboard">
+          <!-- Recommended Partners -->
+
+          <div class="partners-widget">
+            <div class="section-heading">
+              <div>
+                <h2>Recommended Partners</h2>
+
+                <p>People who can help you learn</p>
+              </div>
+
+              <a href="discover.html"> View All </a>
+            </div>
+
+            <div id="partnerList" class="partner-list">
+              <!-- Partners generated by JavaScript -->
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+
+          <div class="quick-actions-widget">
+            <h2>Quick Actions</h2>
+
+            <p>Continue your learning journey</p>
+
+            <div class="quick-actions">
+              <a href="skills.html" class="quick-action">
+                <div class="quick-icon blue-icon">
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+
+                <div>
+                  <strong>Add Skill</strong>
+                  <span>Update your skills</span>
+                </div>
+              </a>
+
+              <a href="discover.html" class="quick-action">
+                <div class="quick-icon green-icon">
+                  <i class="fa-solid fa-user-group"></i>
+                </div>
+
+                <div>
+                  <strong>Find Partner</strong>
+                  <span>Discover learners</span>
+                </div>
+              </a>
+
+              <a href="goals.html" class="quick-action">
+                <div class="quick-icon orange-icon">
+                  <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <div>
+                  <strong>Create Goal</strong>
+                  <span>Set a learning target</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ======================================
+     RECENT ACTIVITY
+====================================== -->
+
+        <section class="activity-section">
+          <div class="activity-widget">
+            <div class="section-heading">
+              <div>
+                <h2>Recent Activity</h2>
+
+                <p>Your latest learning activities</p>
+              </div>
+
+              <a href="history.html"> View History </a>
+            </div>
+
+            <div id="activityList" class="activity-list">
+              <!-- Activities generated by JavaScript -->
+            </div>
+          </div>
+
+          <!-- Community Highlight -->
+
+          <div class="community-highlight">
+            <div class="highlight-icon">
+              <i class="fa-solid fa-users"></i>
+            </div>
+
+            <h2>Community Learning</h2>
+
+            <p>
+              Share your knowledge and help someone learn a new skill today.
+            </p>
+
+            <a href="discover.html" class="highlight-btn">
+              Explore Community
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <!-- <script src="js/storage.js"></script> -->
+    <script src="js/auth.js"></script>
+    <script src="js/achievements.js"></script>
+    <script src="js/matching.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
